@@ -15,7 +15,6 @@ class PrimaryButton extends StatelessWidget {
   final double? height;
   final Alignment? alignment;
   final EdgeInsets? padding;
-  final BorderRadius? radius;
   final Color? textColor;
   final Color? background;
   final Color? strokeColor;
@@ -30,7 +29,6 @@ class PrimaryButton extends StatelessWidget {
     this.height,
     this.alignment,
     this.padding,
-    this.radius,
     this.textColor,
     this.background,
     this.icon,
@@ -50,7 +48,6 @@ class PrimaryButton extends StatelessWidget {
         decoration: ShapeDecoration(
           color: background ?? AppColors.primaryColor,
           shape: RoundedRectangleBorder(
-              borderRadius: radius ?? radius8,
             side: strokeColor != null ? BorderSide(
               width: 1.w,
               color: strokeColor!
@@ -83,7 +80,10 @@ class PrimaryButton extends StatelessWidget {
 
             Text(
               text ?? "Continue",
-              style: AppTextStyles.bodyMedium.copyWith(color: textColor ?? Colors.white, fontWeight: FontWeight.bold),
+              style: AppTextStyles.bodyMedium.copyWith(
+                  color: textColor ?? Colors.white,
+                  fontWeight: FontWeight.bold
+              ),
             ),
           ],
         ),
