@@ -22,24 +22,24 @@ class SearchTextForm extends StatelessWidget {
       textInputAction: TextInputAction.search,
       onFieldSubmitted: (_)=> onSearch(),
       decoration: InputDecoration(
-        hintText: "Search product",
+        hintText: "Search products",
         hintStyle: AppTextStyles.primary.copyWith(color: AppColors.grey),
         filled: true,
-        fillColor: AppColors.greyLight,
+        fillColor: Colors.white,
         suffixIcon: IconButton(
             onPressed: onSearch,
             icon: Icon(Icons.search)
         ),
         focusedBorder: OutlineInputBorder(
-          borderRadius: radius8,
+          borderRadius: .zero,
           borderSide: BorderSide(style: BorderStyle.none),
         ),
         enabledBorder: OutlineInputBorder(
-          borderRadius: radius8,
+          borderRadius: .zero,
           borderSide: BorderSide(style: BorderStyle.none),
         ),
         border: OutlineInputBorder(
-          borderRadius: radius8,
+          borderRadius: .zero,
           borderSide: BorderSide(style: BorderStyle.none),
         ),
       ),
