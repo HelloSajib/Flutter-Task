@@ -2,6 +2,7 @@ import 'package:fluttertask/config/routes/route_error_page.dart';
 import 'package:fluttertask/features/home/home_routes.dart';
 import 'package:fluttertask/features/home/presentation/pages/home_page.dart';
 import 'package:flutter/material.dart';
+import 'package:fluttertask/features/product_details/product_details_routes.dart';
 import 'package:fluttertask/features/products/products_routes.dart';
 import 'package:go_router/go_router.dart';
 
@@ -28,6 +29,9 @@ class AppRouter {
 
       /// Products Routes
       ...ProductsRouter.routes,
+
+      /// Product Details Routes
+      ...ProductDetailsRouter.routes,
 
     ]
   );

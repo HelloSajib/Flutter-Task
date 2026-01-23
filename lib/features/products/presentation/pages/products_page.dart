@@ -7,9 +7,11 @@ import 'package:fluttertask/core/utils/styles/app_colors.dart';
 import 'package:fluttertask/core/utils/ui_helpers/margins.dart';
 import 'package:fluttertask/core/utils/ui_helpers/paddings.dart';
 import 'package:fluttertask/core/utils/ui_helpers/spacing.dart';
+import 'package:fluttertask/features/product_details/presentation/pages/product_details_page.dart';
 import 'package:fluttertask/widgets/app_bars/primary_app_bar.dart';
 import 'package:fluttertask/widgets/item_view/product_item_view.dart';
 import 'package:fluttertask/widgets/text_forms/search_text_form_fields.dart';
+import 'package:go_router/go_router.dart';
 
 class ProductsPage extends HookWidget {
 
@@ -27,7 +29,7 @@ class ProductsPage extends HookWidget {
 
     return Scaffold(
       backgroundColor: AppColors.background,
-      appBar: PrimaryAppBar(title: "Products"),
+      appBar: PrimaryAppBar(title: "ALL Products"),
       body: Container(
         width: 1.sw,
         height: 1.sh,
@@ -55,9 +57,7 @@ class ProductsPage extends HookWidget {
                   Product product = MockData.dummyProducts[index];
 
                   return InkWell(
-                    onTap: () {
-                      // TODO: Implement navigation to product details
-                    },
+                    onTap: () => context.push(ProductDetailsPage.path),
                     child: ProductItemView(
                       margin: margin0,
                       imageUrl: "https://static.vecteezy.com/system/resources/thumbnails/056/102/431/small/futuristic-headphones-with-blue-neon-lights-isolated-on-transparent-background-free-png.png",
@@ -72,6 +72,7 @@ class ProductsPage extends HookWidget {
                       productId: product.id ?? "",
                     ),
                   );
+
                 },
               ),
             )

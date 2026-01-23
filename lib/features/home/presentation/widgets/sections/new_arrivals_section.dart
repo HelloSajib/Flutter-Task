@@ -6,6 +6,7 @@ import 'package:flutter_staggered_grid_view/flutter_staggered_grid_view.dart';
 import 'package:fluttertask/core/mock_data/mock_data.dart';
 import 'package:fluttertask/core/utils/ui_helpers/margins.dart';
 import 'package:fluttertask/features/home/presentation/widgets/section_header.dart';
+import 'package:fluttertask/features/product_details/presentation/pages/product_details_page.dart';
 import 'package:fluttertask/features/products/presentation/pages/products_page.dart';
 import 'package:fluttertask/widgets/item_view/product_item_view.dart';
 import 'package:go_router/go_router.dart';
@@ -37,9 +38,7 @@ class NewArrivalsSection extends HookWidget {
             Product product = MockData.dummyProducts[index];
 
             return InkWell(
-              onTap: () {
-                // TODO: Implement navigation to product details
-              },
+              onTap: () => context.push(ProductDetailsPage.path),
               child: ProductItemView(
                 margin: margin0,
                 imageUrl: "https://static.vecteezy.com/system/resources/thumbnails/056/102/431/small/futuristic-headphones-with-blue-neon-lights-isolated-on-transparent-background-free-png.png",
