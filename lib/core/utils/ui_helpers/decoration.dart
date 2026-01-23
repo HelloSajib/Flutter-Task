@@ -13,23 +13,16 @@ final OutlineInputBorder primaryInputBorder = OutlineInputBorder(
 );
 
 
-final Decoration primaryDecoration = ShapeDecoration(
+final Decoration primaryDecoration = BoxDecoration(
   color: Colors.white,
-  shape: RoundedRectangleBorder(
-    side: BorderSide(
-      width: 1,
-      color: const Color(0xFFE2E2E2),
-    ),
-    borderRadius: BorderRadius.circular(18),
-  ),
-  shadows: [
+  boxShadow: [
     BoxShadow(
       color: Color(0x00000000),
       blurRadius: 12,
       offset: Offset(0, 6),
       spreadRadius: 0,
     )
-  ],
+  ]
 );
 
 

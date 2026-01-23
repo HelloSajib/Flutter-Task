@@ -6,8 +6,8 @@ class AppColors {
   AppColors._(); // Prevent instantiation
 
   // Brand Colors
-  static const Color primaryColor = Color(0xFF1D65FF);
-  static const Color grey = Color(0xFF999999);
+  static const Color primaryColor = Color(0xFFFFBB38);
+  static const Color grey = Color(0xFF797979);
   static const Color greyLight = Color(0xFFEEEEEE);
   static const Color goldColor = Color(0xFFF3603F);
   static const Color greenColor = Color(0xFF53B175);
@@ -18,7 +18,7 @@ class AppColors {
   static const Color deepPurpleAccent = Color(0xFF7364E6);
   static const Color deepGreen = Color(0xFF0D6E58);
   static const Color deepPink = Color(0xFFAC136F);
-  static const Color deepRed = Color(0xFFC22A2C);
+  static const Color deepRed = Color(0xFFEF262C);
   static const Color tealBlue = Color(0xFF138BAC);
 
 
@@ -33,22 +33,6 @@ class AppColors {
   static const Color errorRed = Color(0xFFFB1518);
 
   // Background
-  static const Color background = Color(0xFFFFFFFF);
-
-
-
-  /// Splash Colors
-  static Color randomColors(){
-    const List<Color> colors = [
-      blueLight,
-      deepOrange,
-      deepPurpleAccent,
-      deepGreen,
-      deepPink,
-      deepRed,
-      tealBlue
-    ];
-    return colors[Random().nextInt(colors.length)];
-  }
+  static const Color background = Color(0xFFF0EFEE);
 
 }

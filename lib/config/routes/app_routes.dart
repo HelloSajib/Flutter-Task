@@ -1,6 +1,6 @@
 import 'package:fluttertask/config/routes/route_error_page.dart';
-import 'package:fluttertask/features/products/presentation/pages/products_page.dart';
-import 'package:fluttertask/features/products/products_routes.dart';
+import 'package:fluttertask/features/home/home_routes.dart';
+import 'package:fluttertask/features/home/presentation/pages/home_page.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
@@ -13,7 +13,7 @@ class AppRouter {
   /// Create GoRouter instance
   static final GoRouter routes = GoRouter(
     navigatorKey: navigatorKey,
-    initialLocation: ProductsPage.path, // Default route
+    initialLocation: HomePage.path, // Default route
     debugLogDiagnostics: true,
     errorBuilder: (context,state)=> ErrorPage(state: state),
     redirect: (BuildContext context, GoRouterState state){
@@ -22,8 +22,8 @@ class AppRouter {
     routes: [
 
 
-      /// Products Routes
-      ...ProductsRouter.routes,
+      /// Home Routes
+      ...HomeRouter.routes,
 
     ]
   );
