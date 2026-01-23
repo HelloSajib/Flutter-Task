@@ -1,4 +1,5 @@
 import 'package:fluttertask/config/routes/route_error_page.dart';
+import 'package:fluttertask/features/bottom_navigation/bottom_navigation_routes.dart';
 import 'package:fluttertask/features/home/home_routes.dart';
 import 'package:fluttertask/features/home/presentation/pages/home_page.dart';
 import 'package:flutter/material.dart';
@@ -25,7 +26,7 @@ class AppRouter {
 
 
       /// Home Routes
-      ...HomeRouter.routes,
+      ...BottomNavigationRouter.routes,
 
       /// Products Routes
       ...ProductsRouter.routes,

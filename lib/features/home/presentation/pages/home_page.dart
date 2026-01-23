@@ -28,10 +28,9 @@ class HomePage extends HookWidget {
         child: Container(
           width: 1.sw,
           height: 1.sh,
-          padding: paddingV24,
+          padding: paddingTop16,
           child: ListView(
             children: [
-
               Padding(
                 padding: paddingH24,
                 child: SearchTextFormFields(
@@ -39,16 +38,13 @@ class HomePage extends HookWidget {
                   onSearch: onSearch,
                 ),
               ),
-
               gap18,
-
               CategoriesSections(),
-
               Padding(
                 padding: paddingH24,
                 child: NewArrivalsSection(),
               ),
-
+              gap12,
             ],
           ),
         ),
