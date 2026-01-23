@@ -34,7 +34,7 @@ class HomePage extends HookWidget {
 
               Padding(
                 padding: paddingH24,
-                child: SearchTextForm(
+                child: SearchTextFormFields(
                   controller: controller,
                   onSearch: onSearch,
                 ),

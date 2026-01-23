@@ -2,6 +2,7 @@ import 'package:fluttertask/config/routes/route_error_page.dart';
 import 'package:fluttertask/features/home/home_routes.dart';
 import 'package:fluttertask/features/home/presentation/pages/home_page.dart';
 import 'package:flutter/material.dart';
+import 'package:fluttertask/features/products/products_routes.dart';
 import 'package:go_router/go_router.dart';
 
 final GlobalKey<NavigatorState> navigatorKey = GlobalKey<NavigatorState>();
@@ -24,6 +25,9 @@ class AppRouter {
 
       /// Home Routes
       ...HomeRouter.routes,
+
+      /// Products Routes
+      ...ProductsRouter.routes,
 
     ]
   );

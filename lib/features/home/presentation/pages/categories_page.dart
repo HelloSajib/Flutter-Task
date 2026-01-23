@@ -3,8 +3,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_staggered_grid_view/flutter_staggered_grid_view.dart';
-import 'package:fluttertask/core/utils/styles/app_colors.dart';
-import 'package:fluttertask/core/utils/ui_helpers/decoration.dart';
 import 'package:fluttertask/core/utils/ui_helpers/paddings.dart';
 import 'package:fluttertask/features/home/presentation/widgets/item_view/category_item_view.dart';
 import 'package:fluttertask/widgets/app_bars/primary_app_bar.dart';

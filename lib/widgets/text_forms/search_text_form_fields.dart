@@ -4,11 +4,11 @@ import 'package:fluttertask/core/utils/styles/app_text_styles.dart';
 import 'package:fluttertask/core/utils/ui_helpers/radius.dart';
 import 'package:flutter/material.dart';
 
-class SearchTextForm extends StatelessWidget {
+class SearchTextFormFields extends StatelessWidget {
   final TextEditingController controller;
   final VoidCallback onSearch;
 
-  const SearchTextForm({
+  const SearchTextFormFields({
     super.key,
     required this.controller,
     required this.onSearch
