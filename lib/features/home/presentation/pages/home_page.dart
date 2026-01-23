@@ -10,13 +10,14 @@ import 'package:fluttertask/widgets/text_forms/search_text_form_fields.dart';
 
 class HomePage extends HookWidget {
 
-  static const String path = '/home';
-  static const String name = 'home';
+  static const String path = "/home";
+  static const String name = "home";
 
   const HomePage({super.key});
 
   @override
   Widget build(BuildContext context) {
+
     final controller = useTextEditingController();
 
     void onSearch() {}

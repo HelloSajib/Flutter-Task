@@ -34,7 +34,7 @@ class AppTextStyles {
   static TextStyle appBarTextStyles = GoogleFonts.inter(
     fontSize: 18.sp,
     fontWeight: FontWeight.w600,
-    color: Colors.white,
+    color: AppColors.textGrey,
   );
 
   static TextStyle displayLarge = GoogleFonts.inter(
