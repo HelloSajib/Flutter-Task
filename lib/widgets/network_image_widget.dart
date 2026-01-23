@@ -51,11 +51,10 @@ class NetworkImageWidget extends StatelessWidget {
 
           // Error fallback
           errorBuilder: (context, error, stackTrace) {
-            return Image.asset(
-              "assets/images/placeholder.png",
-              width: width ?? 100.w,
-              height: height ?? 120.w,
-              fit: BoxFit.cover,
+            return Container(
+              width: 1.sw,
+              height: 110.h,
+              color: AppColors.greyLight,
             );
           },
         ),
