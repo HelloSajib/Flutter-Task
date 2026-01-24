@@ -1,9 +1,9 @@
 import 'package:fluttertask/features/products/data/models/products_model.dart';
 
 class ProductsEntity {
-  final Products? products;
+  final ProductsData? productsData;
 
   ProductsEntity({
-    this.products,
+    this.productsData,
   });
 }

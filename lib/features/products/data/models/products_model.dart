@@ -3,17 +3,17 @@ import 'dart:convert';
 import 'package:fluttertask/features/products/domain/entities/products_entity.dart';
 
 class ProductsModel {
-  final Products? products;
+  final ProductsData? productsData;
 
   ProductsModel({
-    this.products,
+    this.productsData,
   });
 
   ProductsModel copyWith({
-    Products? products,
+    ProductsData? productsData,
   }) =>
       ProductsModel(
-        products: products ?? this.products,
+        productsData: productsData ?? this.productsData,
       );
 
   factory ProductsModel.fromRawJson(String str) => ProductsModel.fromJson(json.decode(str));
@@ -21,22 +21,22 @@ class ProductsModel {
   String toRawJson() => json.encode(toJson());
 
   factory ProductsModel.fromJson(Map<String, dynamic> json) => ProductsModel(
-    products: json["products"] == null ? null : Products.fromJson(json["products"]),
+    productsData: json["products"] == null ? null : ProductsData.fromJson(json["products"]),
   );
 
   Map<String, dynamic> toJson() => {
-    "products": products?.toJson(),
+    "products": productsData?.toJson(),
   };
 
   ProductsEntity toEntity()=> ProductsEntity(
-    products: products
+    productsData: productsData
   );
 
 }
 
-class Products {
+class ProductsData {
   final int? currentPage;
-  final List<Datum>? data;
+  final List<Product>? products;
   final String? firstPageUrl;
   final int? from;
   final int? lastPage;
@@ -49,9 +49,9 @@ class Products {
   final int? to;
   final int? total;
 
-  Products({
+  ProductsData({
     this.currentPage,
-    this.data,
+    this.products,
     this.firstPageUrl,
     this.from,
     this.lastPage,
@@ -65,9 +65,9 @@ class Products {
     this.total,
   });
 
-  Products copyWith({
+  ProductsData copyWith({
     int? currentPage,
-    List<Datum>? data,
+    List<Product>? data,
     String? firstPageUrl,
     int? from,
     int? lastPage,
@@ -80,9 +80,9 @@ class Products {
     int? to,
     int? total,
   }) =>
-      Products(
+      ProductsData(
         currentPage: currentPage ?? this.currentPage,
-        data: data ?? this.data,
+        products: data ?? this.products,
         firstPageUrl: firstPageUrl ?? this.firstPageUrl,
         from: from ?? this.from,
         lastPage: lastPage ?? this.lastPage,
@@ -96,13 +96,13 @@ class Products {
         total: total ?? this.total,
       );
 
-  factory Products.fromRawJson(String str) => Products.fromJson(json.decode(str));
+  factory ProductsData.fromRawJson(String str) => ProductsData.fromJson(json.decode(str));
 
   String toRawJson() => json.encode(toJson());
 
-  factory Products.fromJson(Map<String, dynamic> json) => Products(
+  factory ProductsData.fromJson(Map<String, dynamic> json) => ProductsData(
     currentPage: json["current_page"],
-    data: json["data"] == null ? [] : List<Datum>.from(json["data"]!.map((x) => Datum.fromJson(x))),
+    products: json["data"] == null ? [] : List<Product>.from(json["data"]!.map((x) => Product.fromJson(x))),
     firstPageUrl: json["first_page_url"],
     from: json["from"],
     lastPage: json["last_page"],
@@ -118,7 +118,7 @@ class Products {
 
   Map<String, dynamic> toJson() => {
     "current_page": currentPage,
-    "data": data == null ? [] : List<dynamic>.from(data!.map((x) => x.toJson())),
+    "data": products == null ? [] : List<dynamic>.from(products!.map((x) => x.toJson())),
     "first_page_url": firstPageUrl,
     "from": from,
     "last_page": lastPage,
@@ -133,7 +133,7 @@ class Products {
   };
 }
 
-class Datum {
+class Product {
   final int? id;
   final String? name;
   final String? shortName;
@@ -156,7 +156,7 @@ class Datum {
   final dynamic totalSold;
   final List<dynamic>? activeVariants;
 
-  Datum({
+  Product({
     this.id,
     this.name,
     this.shortName,
@@ -180,7 +180,7 @@ class Datum {
     this.activeVariants,
   });
 
-  Datum copyWith({
+  Product copyWith({
     int? id,
     String? name,
     String? shortName,
@@ -203,7 +203,7 @@ class Datum {
     dynamic totalSold,
     List<dynamic>? activeVariants,
   }) =>
-      Datum(
+      Product(
         id: id ?? this.id,
         name: name ?? this.name,
         shortName: shortName ?? this.shortName,
@@ -227,11 +227,11 @@ class Datum {
         activeVariants: activeVariants ?? this.activeVariants,
       );
 
-  factory Datum.fromRawJson(String str) => Datum.fromJson(json.decode(str));
+  factory Product.fromRawJson(String str) => Product.fromJson(json.decode(str));
 
   String toRawJson() => json.encode(toJson());
 
-  factory Datum.fromJson(Map<String, dynamic> json) => Datum(
+  factory Product.fromJson(Map<String, dynamic> json) => Product(
     id: json["id"],
     name: json["name"],
     shortName: json["short_name"],
