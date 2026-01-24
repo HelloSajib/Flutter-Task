@@ -59,8 +59,7 @@ class ProductDetailsPage extends HookWidget {
                      child: Column(
                        children: [
                          ProductImageSection(
-                           //thumbImage: productDetails?.thumbImage ?? "",
-                           thumbImage: "https://static.vecteezy.com/system/resources/thumbnails/056/102/431/small/futuristic-headphones-with-blue-neon-lights-isolated-on-transparent-background-free-png.png",
+                           thumbImage: productDetails?.thumbImage ?? "",
                            variantsImages: List<String>.from(productDetails?.activeVariants ?? []),
                          ),
                          gap24,

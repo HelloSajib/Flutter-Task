@@ -9,6 +9,8 @@ class ApiUrls {
   /// Production Base Url
   static const String _baseURL = "https://mamunuiux.com/flutter_task";
 
+  /// Image Base Url
+  static const String _imageBaseURL = "https://mamunuiux-files.s3.ap-south-1.amazonaws.com/images/";
 
   /// Home Endpoints
   static const String home = "/api";
@@ -19,6 +21,8 @@ class ApiUrls {
 
   // Public getter to access the base URL
   static String get baseURL => _baseURL;
+  static String get imageBaseURL => _imageBaseURL;
+
 
   // Pass without access token
   static List<String> basicAuthUrls = [];

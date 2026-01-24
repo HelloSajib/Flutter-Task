@@ -3,6 +3,7 @@ class Assets {
   Assets._();
 
   static const String iconsCartIcon = 'assets/icons/cart_icon.svg';
+  static const String iconsEmptyIcon = 'assets/icons/empty_icon.png';
   static const String iconsHomeIcon = 'assets/icons/home_icon.svg';
   static const String iconsMessageIcon = 'assets/icons/message_icon.svg';
   static const String iconsOrderIcon = 'assets/icons/order_icon.svg';

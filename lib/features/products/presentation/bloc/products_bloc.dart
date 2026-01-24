@@ -19,8 +19,7 @@ class ProductsBloc extends Bloc<ProductsEvent,ProductsState> {
 
   Future<void> _onGetProducts(GetProducts event, Emitter<ProductsState> emit) async {
     emit(state.copyWith(status: Status.loading));
-    Map<String,dynamic> updateQueryParams = {"limit": 10};
-    var result = await sl<GetProductsUseCase>().call(params: updateQueryParams);
+    var result = await sl<GetProductsUseCase>().call();
     result.fold(
             (error) => emit(state.copyWith(status: Status.error, message: error.message)),
             (data) => emit(state.copyWith(

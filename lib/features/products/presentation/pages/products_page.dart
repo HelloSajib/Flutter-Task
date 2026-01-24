@@ -3,6 +3,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_staggered_grid_view/flutter_staggered_grid_view.dart';
+import 'package:fluttertask/core/constants/api_urls.dart';
 import 'package:fluttertask/core/mock_data/mock_data.dart' hide Product;
 import 'package:fluttertask/core/utils/extensions/null_empty_extension.dart';
 import 'package:fluttertask/core/utils/extensions/status_extension.dart';
@@ -94,7 +95,7 @@ class ProductsPage extends HookWidget {
                             },
                             child: ProductItemView(
                               margin: margin0,
-                              imageUrl: "https://static.vecteezy.com/system/resources/thumbnails/056/102/431/small/futuristic-headphones-with-blue-neon-lights-isolated-on-transparent-background-free-png.png",
+                              imageUrl: ApiUrls.imageBaseURL + (product.thumbImage ?? ""),
                               price: (product.offerPrice ?? 0).toDouble(),
                               regularPrice: (product.price ?? 0).toDouble(),
                               productTitle: product.name ?? "N/A",

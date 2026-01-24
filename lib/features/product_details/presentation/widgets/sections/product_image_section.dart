@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:fluttertask/core/constants/api_urls.dart';
 import 'package:fluttertask/core/utils/styles/app_colors.dart';
 import 'package:fluttertask/core/utils/ui_helpers/decoration.dart';
 import 'package:fluttertask/core/utils/ui_helpers/paddings.dart';
@@ -36,7 +37,7 @@ class ProductImageSection extends HookWidget {
                 NetworkImageWidget(
                   width: 1.sw,
                   height: 350.h,
-                  imageUrl: selectedImageUrl.value,
+                  imageUrl: ApiUrls.imageBaseURL + selectedImageUrl.value,
                 ),
               ],
             ),
@@ -64,7 +65,7 @@ class ProductImageSection extends HookWidget {
                       ),
                     ): primaryDecoration,
                     child: NetworkImageWidget(
-                      imageUrl: imageUrl,
+                      imageUrl: ApiUrls.imageBaseURL + imageUrl,
                     ),
                   ),
                 );
