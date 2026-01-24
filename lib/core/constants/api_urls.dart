@@ -10,9 +10,11 @@ class ApiUrls {
   static const String _baseURL = "https://mamunuiux.com/flutter_task";
 
 
+  /// Home Endpoints
+  static const String home = "/api";
+
   /// Products Endpoints
   static const String products = "/api/product";
-  static const String searchProducts = "/products/search";
 
 
   // Public getter to access the base URL
