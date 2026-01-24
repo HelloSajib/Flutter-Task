@@ -1,16 +1,16 @@
-# fluttertask
 
-A new Flutter project.
+### 🧪 Development Environment
 
-## Getting Started
+This SDK was built and tested with the following environment:
 
-This project is a starting point for a Flutter application.
+```
+[√] Flutter (Channel stable, 3.38.5, on Microsoft Windows [Version 10.0.22000.2538], locale en-US) [673ms]
+    • Flutter version 3.38.5 on channel stable at C:\src\flutter
+    • Upstream repository https://github.com/flutter/flutter.git
+    • Framework revision f6ff1529fd (6 weeks ago), 2025-12-11 11:50:07 -0500
+    • Engine revision 1527ae0ec5
+    • Dart version 3.10.4
+    • DevTools version 2.51.1
+```
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+> ✅ **Note**: It is recommended to use the same or newer version of Flutter and Dart to avoid compatibility issues.
