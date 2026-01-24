@@ -7,11 +7,11 @@ class ApiUrls {
   /// Staging Base Url
   //static const String _baseURL = "http://192.168.20.244:9090";
   /// Production Base Url
-  static const String _baseURL = "https://dummyjson.com";
+  static const String _baseURL = "https://mamunuiux.com/flutter_task";
 
 
   /// Products Endpoints
-  static const String products = "/products";
+  static const String products = "/api/products";
   static const String searchProducts = "/products/search";
 
 
