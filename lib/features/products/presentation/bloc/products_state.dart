@@ -7,14 +7,18 @@ class ProductsState extends Equatable {
   final Status status;
   final Status paginationStatus;
   final List<Product>? products;
+  final List<CategoryProduct>? categoryProducts;
   final ProductsEntity? productsEntity;
+  final CategoryProductsEntity? categoryProductsEntity;
 
   const ProductsState({
     required this.message,
     required this.status,
     required this.paginationStatus,
     required this.products,
+    required this.categoryProducts,
     required this.productsEntity,
+    required this.categoryProductsEntity
   });
 
   /// Initial state factory
@@ -23,7 +27,9 @@ class ProductsState extends Equatable {
     status: Status.initial,
     paginationStatus: Status.initial,
     productsEntity: null,
+    categoryProductsEntity: null,
     products: null,
+    categoryProducts: null
   );
 
   /// Copy with new values
@@ -33,6 +39,8 @@ class ProductsState extends Equatable {
     Status? paginationStatus,
     List<Product>? products,
     ProductsEntity? productsEntity,
+    List<CategoryProduct>? categoryProducts,
+    CategoryProductsEntity? categoryProductsEntity
   }) {
     return ProductsState(
       message: message ?? this.message,
@@ -40,6 +48,8 @@ class ProductsState extends Equatable {
       paginationStatus: paginationStatus ?? this.paginationStatus,
       products: products ?? this.products,
       productsEntity: productsEntity ?? this.productsEntity,
+      categoryProducts: categoryProducts ?? this.categoryProducts,
+      categoryProductsEntity: categoryProductsEntity ?? this.categoryProductsEntity
     );
   }
 
@@ -50,7 +60,9 @@ class ProductsState extends Equatable {
     status,
     products,
     paginationStatus,
-    productsEntity
+    productsEntity,
+    categoryProducts,
+    categoryProductsEntity
   ];
 
 }

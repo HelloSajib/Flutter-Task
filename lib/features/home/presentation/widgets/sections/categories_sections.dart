@@ -13,6 +13,7 @@ import 'package:fluttertask/features/home/presentation/pages/categories_page.dar
 import 'package:fluttertask/features/home/presentation/pages/home_page.dart';
 import 'package:fluttertask/features/home/presentation/widgets/item_view/category_item_view.dart';
 import 'package:fluttertask/features/home/presentation/widgets/section_header.dart';
+import 'package:fluttertask/features/products/presentation/pages/category_products_page.dart';
 import 'package:fluttertask/widgets/empty_widget.dart';
 import 'package:go_router/go_router.dart';
 
@@ -44,9 +45,21 @@ class CategoriesSections extends StatelessWidget {
                     mainAxisAlignment: .spaceAround,
                     spacing: 10.w,
                     children: (state.homepageCategories ?? []).map((category) {
-                      return CategoryItemView(
-                          image: ApiUrls.imageBaseURL + (category.image ?? ""),
-                          name: category.name ?? "N/A"
+                      return GestureDetector(
+                        onTap: () {
+                          Map<String, dynamic> queryParameters = {
+                            "categoryId": category.id.toString(),
+                            "categoryName": category.name
+                          };
+                          context.pushNamed(
+                            CategoryProductsPage.name,
+                            queryParameters: queryParameters
+                          );
+                        },
+                        child: CategoryItemView(
+                            image: ApiUrls.imageBaseURL + (category.image ?? ""),
+                            name: category.name ?? "N/A"
+                        ),
                       );
                     }).toList(),
                   ),

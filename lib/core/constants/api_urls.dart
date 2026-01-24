@@ -17,6 +17,7 @@ class ApiUrls {
 
   /// Products Endpoints
   static const String products = "/api/product";
+  static const String ctgProducts = "/api/product-by-category/";
 
 
   // Public getter to access the base URL

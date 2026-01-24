@@ -10,7 +10,11 @@ class GetProducts extends ProductsEvent{
 }
 
 
-class GetMoreProducts extends ProductsEvent{
+class GetCategoryProducts extends ProductsEvent{
+
+  final String categoryId;
+  GetCategoryProducts({required this.categoryId});
+
   @override
   List<Object?> get props => [];
 }
