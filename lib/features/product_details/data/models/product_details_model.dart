@@ -449,7 +449,7 @@ class Product {
     createdAt: json["created_at"] == null ? null : DateTime.parse(json["created_at"]),
     updatedAt: json["updated_at"] == null ? null : DateTime.parse(json["updated_at"]),
     averageRating: json["averageRating"],
-    totalSold: json["totalSold"],
+    totalSold: json["totalSold"]?.toString(),
     category: json["category"] == null ? null : Brand.fromJson(json["category"]),
     brand: json["brand"] == null ? null : Brand.fromJson(json["brand"]),
     activeVariants: json["active_variants"] == null ? [] : List<dynamic>.from(json["active_variants"]!.map((x) => x)),

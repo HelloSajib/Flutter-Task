@@ -12,7 +12,7 @@ class CircleLoadingWidget extends StatelessWidget {
         width: 35.w,
         height: 35.w,
         child: CircularProgressIndicator(
-          color: AppColors.blueLight,
+          color: AppColors.primaryColor,
         ),
       ),
     );

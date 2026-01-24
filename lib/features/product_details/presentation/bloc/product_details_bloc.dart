@@ -17,7 +17,7 @@ class ProductDetailsBloc extends Bloc<ProductDetailsEvent, ProductDetailsState>{
 
   Future<void> _onGetProductDetails(GetProductDetails event, Emitter<ProductDetailsState> emit) async {
     emit(state.copyWith(status: Status.loading));
-    var result = await sl<GetProductDetailsUseCase>().call(params: event.productId);
+    var result = await sl<GetProductDetailsUseCase>().call(params: event.slug);
     result.fold(
             (error) => emit(state.copyWith(status: Status.error, message: error.message)),
             (data) => emit(state.copyWith(

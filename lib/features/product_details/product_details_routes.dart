@@ -19,7 +19,9 @@ class ProductDetailsRouter {
         pageBuilder: (context,state ){
           return CustomTransitionPage<void>(
               key: state.pageKey,
-              child: ProductDetailsPage(),
+              child: ProductDetailsPage(
+                slug: state.uri.queryParameters["slug"] ?? "",
+              ),
               transitionsBuilder: routerTransition
           );
         }

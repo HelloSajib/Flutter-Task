@@ -50,16 +50,18 @@ class ProductInfoSection extends StatelessWidget {
               ),
             ],
           ),
-          gap12,
+          gap6,
           Text(
             category,
             style: AppTextStyles.titleMedium,
           ),
-          gap12,
+          gap6,
           Text(
             name,
             style: AppTextStyles.titleLarge,
           ),
+
+          if(reviewCount > 0)
           Row(
             children: [
               RatingWidget(rating: rating),

@@ -13,7 +13,7 @@ final OutlineInputBorder primaryInputBorder = OutlineInputBorder(
 );
 
 
-final Decoration primaryDecoration = BoxDecoration(
+final BoxDecoration primaryDecoration = BoxDecoration(
   color: Colors.white,
   boxShadow: [
     BoxShadow(
@@ -26,7 +26,7 @@ final Decoration primaryDecoration = BoxDecoration(
 );
 
 
-final Decoration secondaryDecoration = BoxDecoration(
+final BoxDecoration secondaryDecoration = BoxDecoration(
   color: Colors.white,
   borderRadius: BorderRadius.circular(16),
   border: Border.all(

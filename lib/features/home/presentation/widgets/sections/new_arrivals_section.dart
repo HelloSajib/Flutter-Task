@@ -38,7 +38,15 @@ class NewArrivalsSection extends HookWidget {
             Product product = MockData.dummyProducts[index];
 
             return InkWell(
-              onTap: () => context.push(ProductDetailsPage.path),
+              onTap: () {
+                Map<String,dynamic> queryParameters = {
+                  "slug": ""
+                };
+                context.pushNamed(
+                    ProductDetailsPage.path,
+                    queryParameters: queryParameters
+                );
+              },
               child: ProductItemView(
                 margin: margin0,
                 imageUrl: "https://static.vecteezy.com/system/resources/thumbnails/056/102/431/small/futuristic-headphones-with-blue-neon-lights-isolated-on-transparent-background-free-png.png",

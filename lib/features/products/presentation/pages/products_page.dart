@@ -83,7 +83,15 @@ class ProductsPage extends HookWidget {
                           Product product = state.products![index];
 
                           return InkWell(
-                            onTap: () => context.push(ProductDetailsPage.path),
+                            onTap: () {
+                              Map<String,dynamic> queryParameters = {
+                                "slug": product.slug
+                              };
+                              context.pushNamed(
+                                  ProductDetailsPage.name,
+                                  queryParameters: queryParameters
+                              );
+                            },
                             child: ProductItemView(
                               margin: margin0,
                               imageUrl: "https://static.vecteezy.com/system/resources/thumbnails/056/102/431/small/futuristic-headphones-with-blue-neon-lights-isolated-on-transparent-background-free-png.png",

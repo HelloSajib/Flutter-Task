@@ -4,12 +4,12 @@ sealed class ProductDetailsEvent extends Equatable{}
 
 class GetProductDetails extends ProductDetailsEvent{
 
-  final String productId;
-  GetProductDetails({required this.productId});
+  final String slug;
+  GetProductDetails({required this.slug});
 
   @override
   List<Object?> get props => [
-    productId
+    slug
   ];
 
 }
