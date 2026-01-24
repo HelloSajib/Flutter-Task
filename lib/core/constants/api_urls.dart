@@ -11,7 +11,7 @@ class ApiUrls {
 
 
   /// Products Endpoints
-  static const String products = "/api/products";
+  static const String products = "/api/product";
   static const String searchProducts = "/products/search";
 
 

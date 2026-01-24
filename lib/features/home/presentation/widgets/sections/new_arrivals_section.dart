@@ -42,15 +42,10 @@ class NewArrivalsSection extends HookWidget {
               child: ProductItemView(
                 margin: margin0,
                 imageUrl: "https://static.vecteezy.com/system/resources/thumbnails/056/102/431/small/futuristic-headphones-with-blue-neon-lights-isolated-on-transparent-background-free-png.png",
-                stock: product.totalStock ?? 0,
-                price: (product.baseMinPrice ?? 0) * (1 - (product.discount ?? 0) / 100),
+                price: 10 ,
                 regularPrice: product.baseMinPrice ?? 0,
-                discount: 10,
                 productTitle: product.name ?? "N/A",
                 productRating: product.averageRating,
-                totalReview: product.numReviews,
-                freeDelivery: product.isFreeDelivery,
-                productId: product.id ?? "",
               ),
             );
           },

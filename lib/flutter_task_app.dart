@@ -21,10 +21,13 @@ class FlutterTaskApp extends StatelessWidget {
       minTextAdapt: true,
       splitScreenMode: true,
       child: ToastificationWrapper(
-        child: MaterialApp.router(
-          debugShowCheckedModeBanner: false,
-          theme: AppTheme.lightTheme,
-          routerConfig: AppRouter.routes,
+        child: MultiBlocProvider(
+          providers: AppBlocProviders.providers,
+          child: MaterialApp.router(
+            debugShowCheckedModeBanner: false,
+            theme: AppTheme.lightTheme,
+            routerConfig: AppRouter.routes,
+          ),
         ),
       ),
     );

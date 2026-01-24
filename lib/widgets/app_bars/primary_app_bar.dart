@@ -29,6 +29,7 @@ class PrimaryAppBar extends StatelessWidget implements PreferredSizeWidget {
       ),
       title: Text(title, style: AppTextStyles.appBarTextStyles),
       centerTitle: true,
+      elevation: 0,
     );
   }
 }

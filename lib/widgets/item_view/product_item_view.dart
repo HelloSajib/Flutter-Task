@@ -15,18 +15,13 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:go_router/go_router.dart';
 
 class ProductItemView extends HookWidget {
-  final String productId;
   final double? width;
   final double? height;
   final double price;
   final double? regularPrice;
-  final int? discount;
-  final bool? freeDelivery;
   final String imageUrl;
-  final int stock;
   final String productTitle;
   final double? productRating;
-  final int? totalReview;
   final EdgeInsetsGeometry? margin;
 
   const ProductItemView({
@@ -34,13 +29,8 @@ class ProductItemView extends HookWidget {
     this.width,
     this.height,
     this.margin,
-    this.freeDelivery,
     this.productRating,
-    this.totalReview,
     this.regularPrice,
-    this.discount,
-    required this.productId,
-    required this.stock,
     required this.price,
     required this.imageUrl,
     required this.productTitle,
@@ -86,11 +76,12 @@ class ProductItemView extends HookWidget {
               ),
 
 
-              Row(
+              Wrap(
+                crossAxisAlignment: .center,
                 spacing: 6.w,
                 children: [
                   Text(
-                    "৳ ${price.toStringAsFixed(2)}",
+                    "\$ ${price.toStringAsFixed(2)}",
                     style: AppTextStyles.primary.copyWith(
                       color: AppColors.deepRed,
                     ),
